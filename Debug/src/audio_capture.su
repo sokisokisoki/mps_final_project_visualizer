@@ -1,0 +1,14 @@
+../src/audio_capture.c:54:13:Process_Half_Buffer	0	static
+../src/audio_capture.c:66:6:Audio_Capture_Init	8	static
+../src/audio_capture.c:107:6:Audio_Capture_Start	8	static
+../src/audio_capture.c:132:6:Audio_Capture_Stop	8	static
+../src/audio_capture.c:147:10:Audio_Capture_GetProcessedFrame	0	static
+../src/audio_capture.c:156:9:Audio_Capture_IsBufferReady	0	static
+../src/audio_capture.c:161:6:Audio_Capture_ClearBufferReady	0	static
+../src/audio_capture.c:166:6:Audio_Capture_GetStats	0	static
+../src/audio_capture.c:173:9:Audio_Capture_Test	0	static
+../src/audio_capture.c:185:6:DMA2_Stream0_IRQHandler	8	static
+../src/audio_capture.c:193:6:DMA2_Stream5_IRQHandler	8	static
+../src/audio_capture.c:203:6:BSP_AUDIO_IN_TransferComplete_CallBack	8	static
+../src/audio_capture.c:230:6:BSP_AUDIO_IN_HalfTransfer_CallBack	8	static
+../src/audio_capture.c:249:6:BSP_AUDIO_IN_Error_CallBack	8	static

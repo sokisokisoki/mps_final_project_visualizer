@@ -1,0 +1,10 @@
+../src/praticle_system.c:119:13:Spawn_Particle_Burst	48	static
+../src/praticle_system.c:93:6:Particle_System_Init	8	static
+../src/praticle_system.c:162:6:Particle_Check_Burst_Conditions	8	static
+../src/praticle_system.c:198:6:Particle_System_Update	0	static
+../src/praticle_system.c:263:6:Particle_System_Render	56	static
+../src/praticle_system.c:333:6:Particle_System_Render_Center	8	static
+../src/praticle_system.c:357:6:Particle_System_Render_Particles_Only	56	static
+../src/praticle_system.c:409:10:Particle_System_GetActiveCount	0	static
+../src/praticle_system.c:414:6:Particle_System_SetBurstThreshold	0	static
+../src/praticle_system.c:421:7:Particle_System_GetPulseRadius	0	static

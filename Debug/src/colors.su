@@ -1,0 +1,10 @@
+../src/colors.c:49:10:RGB565	0	static
+../src/colors.c:53:9:RGB565_GetRed	0	static
+../src/colors.c:57:9:RGB565_GetGreen	0	static
+../src/colors.c:61:9:RGB565_GetBlue	0	static
+../src/colors.c:69:10:HSV_to_RGB565	40	static
+../src/colors.c:113:10:RGB565_Lerp	56	static
+../src/colors.c:133:10:Palette_GetColor	8	static
+../src/colors.c:165:10:Color_FromSpectralCentroid	8	static
+../src/colors.c:178:10:Color_FromEnergy	8	static
+../src/colors.c:183:7:Color_CyclicHue	0	static

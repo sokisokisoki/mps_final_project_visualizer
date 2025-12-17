@@ -1,0 +1,12 @@
+../src/audio_analyzer.c:273:13:Apply_Window	0	static
+../src/audio_analyzer.c:169:18:Calculate_Spectral_Centroid	0	static
+../src/audio_analyzer.c:127:18:Calculate_Band_Energy	4	static
+../src/audio_analyzer.c:215:18:Detect_Onset	0	static
+../src/audio_analyzer.c:241:18:Detect_Bass_Kick	0	static
+../src/audio_analyzer.c:191:18:Calculate_Spectral_Spread	8	static
+../src/audio_analyzer.c:310:13:Extract_Features	16	static
+../src/audio_analyzer.c:82:6:Audio_Analyzer_Init	8	static
+../src/audio_analyzer.c:288:6:Audio_Analyzer_Process	16	static
+../src/audio_analyzer.c:345:18:Audio_Analyzer_GetFeatures	0	static
+../src/audio_analyzer.c:354:12:Audio_Analyzer_GetMagnitude	0	static
+../src/audio_analyzer.c:362:11:Audio_Analyzer_GetBandEnergy	0	static

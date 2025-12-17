@@ -1,0 +1,11 @@
+../src/visualizer.c:64:13:Init_Ripples	8	static
+../src/visualizer.c:82:13:Spawn_Ripple	40	static
+../src/visualizer.c:218:13:Update_Ripples	48	static
+../src/visualizer.c:132:13:Draw_Circle_Outline	64	static
+../src/visualizer.c:305:13:Render_Ripples	32	static
+../src/visualizer.c:368:6:Visualizer_Init	8	static
+../src/visualizer.c:385:6:Visualizer_Update	8	static
+../src/visualizer.c:401:6:Visualizer_Render	8	static
+../src/visualizer.c:414:6:Visualizer_Run	8	static
+../src/visualizer.c:424:6:Visualizer_Test_Ripples	8	static
+../src/visualizer.c:440:6:Visualizer_SetParticleSensitivity	16	static

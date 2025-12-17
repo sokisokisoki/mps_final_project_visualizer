@@ -1,0 +1,8 @@
+/Users/pjs/STM32CubeIDE/workspace_1.19.0/stm32lib/CMSIS/Include/core_cm7.h:2229:22:SCB_EnableICache	0	static,ignoring_inline_asm
+/Users/pjs/STM32CubeIDE/workspace_1.19.0/stm32lib/CMSIS/Include/core_cm7.h:2281:22:SCB_EnableDCache	4	static,ignoring_inline_asm
+../src/init.c:9:13:MPU_Config	32	static
+../src/init.c:83:6:SystemClock_Config	80	static
+../src/init.c:126:6:CPU_CACHE_Enable	8	static
+../src/init.c:185:6:Clock_Inits	160	static
+../src/init.c:144:6:Sys_Init	8	static
+../src/init.c:245:6:SysTick_Handler	8	static

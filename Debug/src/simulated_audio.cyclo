@@ -1,0 +1,3 @@
+../src/simulated_audio.c:28:6:Generate_Synthetic_Audio	6
+../src/simulated_audio.c:62:6:Add_Noise	3
+../src/simulated_audio.c:85:6:Simulated_Audio_Test	7
